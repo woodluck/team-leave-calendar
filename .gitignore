@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.session_state/
+checkpoints/
+memory/
+MEMORY.md
+AGENTS.md
+SOUL.md
+TOOLS.md
+USER.md
+IDENTITY.md
+BOOTSTRAP.md
+HEARTBEAT.md
+*.log
+.DS_Store
